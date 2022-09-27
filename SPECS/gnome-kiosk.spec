@@ -12,7 +12,7 @@
 
 Name:           gnome-kiosk
 Version:        40.0
-Release:        4%{?dist}
+Release:        4%{?dist}.1
 Summary:        Window management and application launching for GNOME
 
 License:        GPLv2+
@@ -114,6 +114,10 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/org.gnome.Kiosk.Searc
 %{_datadir}/wayland-sessions/org.gnome.Kiosk.SearchApp.Session.desktop
 
 %changelog
+* Thu Aug 18 2022 Ray Strode <rstrode@redhat.com> - 40.0-4.1
+- Rebuild
+  Related: #2119427
+
 * Wed Aug 11 2021 Ray Strode <rstrode@redhat.com> - 40.0-4
 - Fix crash when hitting alt-f2
 - Various fixes to the script-session
