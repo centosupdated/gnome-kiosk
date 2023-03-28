@@ -12,7 +12,7 @@
 
 Name:           gnome-kiosk
 Version:        40.0
-Release:        4%{?dist}.1
+Release:        5%{?dist}
 Summary:        Window management and application launching for GNOME
 
 License:        GPLv2+
@@ -48,6 +48,8 @@ Patch20003:     0003-kiosk-script-Install-session-file-with-fallback-in-m.patch
 Patch20004:     0004-kiosk-script-Give-xsession-and-wayland-session-file-.patch
 Patch20005:     0005-kiosk-script-Add-a-hint-about-using-firefox-to-the-k.patch
 Patch20006:     0006-kiosk-script-Send-SIGHUP-to-script-at-shutdown-time.patch
+
+Patch30001:     0001-compositor-Be-more-permissive-about-what-s-considere.patch
 
 %description
 GNOME Kiosk provides a desktop enviroment suitable for fixed purpose, or
@@ -114,9 +116,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/org.gnome.Kiosk.Searc
 %{_datadir}/wayland-sessions/org.gnome.Kiosk.SearchApp.Session.desktop
 
 %changelog
-* Thu Aug 18 2022 Ray Strode <rstrode@redhat.com> - 40.0-4.1
-- Rebuild
-  Related: #2119427
+* Wed Nov 09 2022 Ray Strode <rstrode@redhat.com> - 40.0-5
+- Detect anaconda as the kiosk app better
+  Resolves: #1999060
 
 * Wed Aug 11 2021 Ray Strode <rstrode@redhat.com> - 40.0-4
 - Fix crash when hitting alt-f2
